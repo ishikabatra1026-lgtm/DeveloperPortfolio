@@ -1,0 +1,21 @@
+
+System Information Report
+Name: Ishika Batra | Roll No: 2601722009
+Date: Sat Dec 6 02:30:00 IST 2026
+
+
+--- CPU Information ---
+Model name: Intel(R) Core(TM) i5-1135G7 @ 2.40GHz
+CPU(s): 4
+
+--- Memory Information ---
+               total        used        free      shared  buff/cache   available
+Mem:           7.7Gi       2.1Gi       4.5Gi       245Mi       1.1Gi       5.2Gi
+
+--- Top 3 Processes by CPU Usage ---
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+ishika       120  5.2  1.2  456789  98765 ?        Sl   09:05   0:10 /usr/lib/firefox/firefox
+ishika       145  2.1  0.8  234567  65432 ?        Sl   09:06   0:05 /usr/bin/gnome-terminal
+ishika       189  1.0  0.3  123456  23456 pts/0    Ss   09:10   0:00 bash
+
+Report generated successfully.
